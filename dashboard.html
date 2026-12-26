@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <title>FB 留言彙總回覆台</title>
+  <link rel="stylesheet" href="dashboard.css" />
+</head>
+<body>
+  <header>
+    <h1>📋 FB 留言彙總回覆台</h1>
+    <div id="post-info">載入中…</div>
+    <div class="toolbar">
+      <select id="filter">
+        <option value="unreplied">未回覆</option>
+        <option value="replied">已回覆</option>
+        <option value="all">全部</option>
+      </select>
+      <button id="btn-rescan">↻ 重新掃描</button>
+      <button id="btn-open-post">開啟貼文頁</button>
+      <span id="summary"></span>
+    </div>
+  </header>
+  <table id="tbl">
+    <thead>
+      <tr>
+        <th>#</th>
+        <th>作者</th>
+        <th>留言內容</th>
+        <th>時間</th>
+        <th>狀態</th>
+        <th>回覆操作</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+  <script src="dashboard.js"></script>
+</body>
+</html>

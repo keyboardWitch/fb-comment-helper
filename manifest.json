@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "FB 留言彙總回覆助手 (本地版)",
+  "version": "2.7",
+  "description": "掃描當前開啟的貼文（懸浮視窗或獨立頁面）留言，在彙總頁查看完整回覆上下文並可直接回覆",
+  "permissions": ["storage", "tabs"],
+  "host_permissions": ["*://*.facebook.com/*"],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    {
+      "matches": ["*://*.facebook.com/*"],
+      "js": ["content.js"],
+      "css": ["style.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
